@@ -417,6 +417,3 @@ http://127.0.0.1:5000/api/health
 - Close other applications using the webcam.
 - Try Chrome or Edge.
 
-## License
-
-This project is provided under the MIT License. You may use, modify, and distribute the code with attribution. If this repository is published publicly, add a dedicated `LICENSE` file containing the full MIT License text.
